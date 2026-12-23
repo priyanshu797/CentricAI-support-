@@ -1,0 +1,98 @@
+# ══════════════════════════════════════════════════════════════════════════════
+# CentrixSupport — Python dependencies (Python 3.10 Compatible)
+# ══════════════════════════════════════════════════════════════════════════════
+
+# ── Web framework ─────────────────────────────────────────────────────────────
+flask==3.0.0
+flask-cors==4.0.0
+werkzeug==3.0.1
+gunicorn==21.2.0
+
+# ── Environment / config ──────────────────────────────────────────────────────
+python-dotenv==1.0.1
+
+# ── AI / LLM providers ────────────────────────────────────────────────────────
+groq==0.11.0
+openai==1.54.4
+
+# ── LlamaIndex RAG stack ───────────────────────────────────────────────────────
+# Note: Downgraded to 0.11.x for Python 3.10 compatibility
+llama-index-core==0.11.23
+llama-index-embeddings-huggingface==0.3.1
+llama-index-llms-groq==0.2.1
+llama-index-readers-file==0.2.2
+
+# ── LangChain ───
+langchain==0.3.7
+langchain-core==0.3.15
+langchain-community==0.3.5
+
+# ── Embeddings & cross-encoder reranking ──────────────────────────────────────
+sentence-transformers==3.0.1
+
+# ── PyTorch (CPU) ─────────────────────────────────────────────────────────────
+# Fixed fake versions (2.14.1 -> 2.4.1)
+torch==2.5.1
+torchvision==0.20.1
+torchaudio==2.5.1
+
+# ── Transformers / tokenizers (HuggingFace) ───────────────────────────────────
+transformers==4.44.2
+tokenizers==0.19.1
+huggingface-hub==0.24.7
+tiktoken==0.7.0
+
+# ── Vector search ─────────────────────────────────────────────────────────────
+faiss-cpu==1.8.0
+
+# ── Numerical / scientific ────────────────────────────────────────────────────
+# Pinned numpy to 1.x because opencv-python-headless 4.10 does not support numpy 2.x
+numpy==1.26.4
+scipy==1.14.1
+scikit-learn==1.5.2
+
+# ── Document parsing ──────────────────────────────────────────────────────────
+pdfplumber==0.11.4
+python-docx==1.1.2
+pytesseract==0.3.13
+opencv-python-headless==4.10.0.84
+Pillow==10.4.0
+
+# ── Audio transcription (Whisper) ─────────────────────────────────────────────
+openai-whisper==20240930
+ffmpeg-python==0.2.0
+soundfile==0.12.1
+numba==0.60.0
+llvmlite==0.43.0
+
+# ── Audio playback ────────────────────────────────────────────────────────────
+playsound==1.3.0
+
+# ── NLP ───────────────────────────────────────────────────────────────────────
+nltk==3.9.1
+regex==2024.9.11
+
+# ── MongoDB ───────────────────────────────────────────────────────────────────
+pymongo==4.10.1
+
+# ── Observability ─────────────────────────────────────────────────────────────
+# Note: Downgraded to Langfuse v2 because v4+ requires Python 3.11+
+langfuse==2.53.3
+opentelemetry-api==1.27.0
+opentelemetry-sdk==1.27.0
+
+# ── HTTP client ───────────────────────────────────────────────────────────────
+requests==2.32.3
+serpapi==0.1.5
+httpx==0.27.2
+httpcore==1.0.6
+anyio==4.6.0
+
+# ── MCP / JSON ────────────────────────────────────────────────────────────────
+mcp==1.1.3
+jsonschema==4.23.0
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+tqdm==4.66.5
+more-itertools==10.5.0
+polars==1.9.0
